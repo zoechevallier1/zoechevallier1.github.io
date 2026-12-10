@@ -1,7 +1,7 @@
 // get the ninja-keys element
 const ninja = document.querySelector('ninja-keys');
 
-// add the home and posts menu items
+// add site navigation and profile links
 ninja.data = [{
     id: "nav-about-me",
     title: "About Me",
