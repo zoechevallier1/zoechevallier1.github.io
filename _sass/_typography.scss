@@ -56,6 +56,17 @@ table.table a {
   }
 }
 
+.post p a[href] {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.post a[href]:focus-visible,
+.navbar a[href]:focus-visible {
+  outline: 2px solid var(--global-theme-color);
+  outline-offset: 3px;
+}
+
 blockquote {
   background: var(--global-bg-color);
   border-left: 5px solid var(--global-theme-color);

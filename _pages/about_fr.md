@@ -7,6 +7,13 @@ ref: about
 nav: true
 subtitle: <a href='#'>Chercheuse à l'Université de Vérone, Italie</a>.
 
+cv_download_label: Télécharger le CV
+research_title: Recherches en cours
+research_summary: >
+  Dans le cadre du [projet DataGEMS](https://datagems.eu/), je travaille sur un moteur qui permet d’interroger des données issues de différents systèmes de stockage.
+  Mes travaux s’appuient sur les graphes de connaissances virtuels pour offrir un accès unifié à ces sources.
+featured_publication_title: Publication à la une
+
 profile:
   align: right
   image: ZoeChevallier.jpeg
@@ -29,6 +36,6 @@ latest_posts:
 
 <!-- Écrivez ici votre version française de la page About. -->
 
-Je suis chercheuse en contrat postdoctoral à l'Université de Vérone, en Italie, sous la supervision de Matteo Lissandrini. Mes recherches portent sur la découverte et la gestion des données, en particulier sur les graphes de connaissances. Je participe actuellement au projet DataGEMS, notamment sur le développement d'un moteur de requêtes polyglotte.
+Je suis chercheuse en contrat postdoctoral à l'Université de Vérone, en Italie, sous la supervision de Matteo Lissandrini. Mes recherches portent sur la découverte et la gestion des données, en particulier sur les graphes de connaissances.
 
 J'ai obtenu mon doctorat, intitulé "Découverte et extraction de données pertinentes dans le web des données", en septembre 2025 au laboratoire DAVID (Université de Versailles Paris-Saclay) en collaboration avec la collectivité Grand Paris Sud. Ma thèse a été encadrée par Zoubida Kedad et Béatrice Finance.

@@ -12,6 +12,9 @@ layout: default
       {% endif %}
     </h1>
     <p class="desc">{{ page.subtitle }}</p>
+    {% if page.cv_download_label and site.data.socials.cv_pdf %}
+      <a class="profile-cv-link" href="{{ site.data.socials.cv_pdf | relative_url }}" download>{{ page.cv_download_label }}</a>
+    {% endif %}
   </header>
 
   <article>
@@ -45,6 +48,20 @@ layout: default
     {% endif %}
 
     <div class="clearfix">{{ content }}</div>
+
+    {% if page.research_title and page.research_summary %}
+      <section class="research-highlight" aria-labelledby="research-title">
+        <h2 id="research-title">{{ page.research_title }}</h2>
+        {{ page.research_summary | markdownify }}
+      </section>
+    {% endif %}
+
+    {% if page.featured_publication_title %}
+      <section class="publications featured-publication" aria-labelledby="featured-publication-title">
+        <h2 id="featured-publication-title">{{ page.featured_publication_title }}</h2>
+        {% bibliography --group_by none --query @*[featured=true]* %}
+      </section>
+    {% endif %}
 
     <!-- News -->
     {% if page.announcements and page.announcements.enabled %}

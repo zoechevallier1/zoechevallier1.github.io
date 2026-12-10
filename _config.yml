@@ -325,6 +325,7 @@ filtered_bibtex_keywords:
     code,
     dimensions,
     eprint,
+    featured,
     google_scholar_id,
     hal,
     html,
