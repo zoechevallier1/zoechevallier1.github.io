@@ -8,10 +8,12 @@ Visit the site in [English](https://zoechevallier1.github.io/) or [French](https
 
 <!--ts-->
 
-- [Updating the site](#updating-the-site)
-- [Local preview](#local-preview)
-- [Deployment](#deployment)
-- [Theme and license](#theme-and-license)
+- [Zoé Chevallier · Academic website](#zoé-chevallier--academic-website)
+  - [Contents](#contents)
+  - [Updating the site](#updating-the-site)
+  - [Local preview](#local-preview)
+  - [Deployment](#deployment)
+  - [Theme and license](#theme-and-license)
 
 <!--te-->
 
