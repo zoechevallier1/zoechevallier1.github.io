@@ -6,8 +6,8 @@ lang: fr
 ref: about
 nav: true
 subtitle: Chercheuse postdoctorale à l’<a href="https://www.dlls.univr.it/?ent=persona&amp;id=100156#tab-ricerca">Université de Vérone</a>
-research_intro: >
-  Dans le cadre du [projet DataGEMS](https://datagems.eu/), j’utilise des graphes de connaissances virtuels pour faciliter la recherche et l’interrogation de données réparties entre différents systèmes de stockage.
+research_interests: [Gestion des données, Découverte de données, Graphes de connaissances]
+
 
 profile:
   align: right
@@ -29,8 +29,6 @@ latest_posts:
   limit: 3
 ---
 
-<!-- Écrivez ici votre version française de la page About. -->
+Dans le cadre du [projet DataGEMS](https://datagems.eu/), je travaille sur le développement d'un moteur de requêtes multi-modèles pour interroger des données hétérogènes. 
 
-Mes recherches postdoctorales sont encadrées par Matteo Lissandrini.
-
-J'ai obtenu mon doctorat, intitulé "Découverte et extraction de données pertinentes dans le web des données", en septembre 2025 au laboratoire DAVID (Université de Versailles Paris-Saclay) en collaboration avec la collectivité Grand Paris Sud. Ma thèse a été encadrée par Zoubida Kedad et Béatrice Finance.
+J'ai obtenu mon doctorat, intitulé "Découverte et extraction de données pertinentes dans le web des données", en septembre 2025 au laboratoire DAVID (Université de Versailles Paris-Saclay) en collaboration avec la collectivité territoriale Grand Paris Sud. Ma thèse a été encadrée par Zoubida Kedad et Béatrice Finance.

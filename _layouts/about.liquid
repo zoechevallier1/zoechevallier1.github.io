@@ -12,6 +12,9 @@ layout: default
       {% endif %}
     </h1>
     <p class="desc">{{ page.subtitle }}</p>
+    {% if page.research_interests %}
+      <p class="font-weight-bold">{{ page.research_interests | join: ' · ' | escape }}</p>
+    {% endif %}
     {% if page.research_intro %}
       {{ page.research_intro | markdownify }}
     {% endif %}
