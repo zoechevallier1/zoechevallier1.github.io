@@ -99,7 +99,7 @@
       }
 
       .links {
-        a.btn {
+        :is(a, button).btn {
           color: var(--global-text-color);
           border: 1px solid var(--global-text-color);
           padding-left: 1rem;
@@ -178,6 +178,31 @@
     }
     div.award.hidden.open {
       border-color: var(--global-highlight-color);
+    }
+  }
+
+  &.publication-list .links .btn.publication-action {
+    --publication-action-color: var(--global-theme-color);
+    --publication-action-bg: var(--global-theme-tint);
+
+    color: var(--publication-action-color);
+    background-color: var(--publication-action-bg);
+    border-color: var(--publication-action-color);
+
+    &.abstract {
+      --publication-action-color: var(--global-accent-color);
+      --publication-action-bg: var(--global-accent-tint);
+    }
+
+    &:is(:hover, :focus-visible) {
+      color: var(--global-bg-color);
+      background-color: var(--publication-action-color);
+      border-color: var(--publication-action-color);
+    }
+
+    &:focus-visible {
+      outline: 2px solid var(--publication-action-color);
+      outline-offset: 3px;
     }
   }
 }

@@ -4,16 +4,9 @@ title: About Me
 permalink: /
 lang: en
 ref: about
-subtitle: Postdoctoral researcher at the <a href="https://www.univr.it/en/">University of Verona</a>
+subtitle: Postdoctoral researcher at the <a href="https://www.dlls.univr.it/?ent=persona&amp;id=100156#tab-ricerca">University of Verona</a>
 research_intro: >
   In the [DataGEMS project](https://datagems.eu/), I use virtual knowledge graphs to help researchers find and query data across different storage systems.
-
-cv_download_label: Download CV
-research_title: Current research
-research_summary: >
-  In the [DataGEMS project](https://datagems.eu/), I work on a query engine that lets researchers query data across different storage systems.
-  My work uses virtual knowledge graphs to give users a common way to access those sources.
-featured_publication_title: Featured publication
 
 profile:
   align: right

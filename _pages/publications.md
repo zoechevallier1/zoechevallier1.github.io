@@ -15,7 +15,7 @@ nav_order: 1
 
 {% include bib_search.liquid %}
 
-<div class="publications">
+<div class="publications publication-list">
 
 {% bibliography %}
 

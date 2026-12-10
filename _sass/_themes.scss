@@ -13,9 +13,9 @@
   --global-theme-color: #2854a3;
   --global-hover-color: var(--global-theme-color);
   --global-hover-text-color: #{v.$white-color};
-  --research-highlight-bg: #eef4ff;
-  --featured-publication-bg: #fdecf4;
-  --featured-publication-heading: #a32662;
+  --global-theme-tint: #eef4ff;
+  --global-accent-color: #a32662;
+  --global-accent-tint: #fdecf4;
   --global-footer-bg-color: #{v.$grey-color-dark};
   --global-footer-text-color: #{v.$grey-color-light};
   --global-footer-link-color: #{v.$white-color};
@@ -85,9 +85,9 @@ html[data-theme="dark"] {
   --global-text-color-light: #{v.$grey-color};
   --global-theme-color: #8db8ff;
   --global-hover-text-color: #{v.$grey-color-dark};
-  --research-highlight-bg: #1b2b45;
-  --featured-publication-bg: #3b2233;
-  --featured-publication-heading: #f4a8cd;
+  --global-theme-tint: #1b2b45;
+  --global-accent-color: #f4a8cd;
+  --global-accent-tint: #3b2233;
   --global-footer-bg-color: #{v.$grey-color-light};
   --global-footer-text-color: #{v.$grey-color-dark};
   --global-footer-link-color: #{v.$black-color};

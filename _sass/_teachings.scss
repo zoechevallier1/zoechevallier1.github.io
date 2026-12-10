@@ -102,18 +102,19 @@
 .teaching-sidebar-link {
   display: block;
   padding: 0.35rem 0;
-  color: var(--global-text-color);
+  color: var(--global-theme-color);
   text-decoration: none;
   line-height: 1.2;
 
   &:hover,
   &:focus {
     color: var(--global-theme-color);
-    text-decoration: none;
+    text-decoration: underline;
   }
 }
 
 .teaching-layout .card-title {
+  color: var(--global-accent-color);
   font-size: 1.2rem;
 }
 

@@ -5,16 +5,9 @@ permalink: /fr/
 lang: fr
 ref: about
 nav: true
-subtitle: Chercheuse postdoctorale à l’<a href="https://www.univr.it/en/">Université de Vérone</a>
+subtitle: Chercheuse postdoctorale à l’<a href="https://www.dlls.univr.it/?ent=persona&amp;id=100156#tab-ricerca">Université de Vérone</a>
 research_intro: >
   Dans le cadre du [projet DataGEMS](https://datagems.eu/), j’utilise des graphes de connaissances virtuels pour faciliter la recherche et l’interrogation de données réparties entre différents systèmes de stockage.
-
-cv_download_label: Télécharger le CV
-research_title: Recherches en cours
-research_summary: >
-  Dans le cadre du [projet DataGEMS](https://datagems.eu/), je travaille sur un moteur qui permet d’interroger des données issues de différents systèmes de stockage.
-  Mes travaux s’appuient sur les graphes de connaissances virtuels pour offrir un accès unifié à ces sources.
-featured_publication_title: Publication à la une
 
 profile:
   align: right
