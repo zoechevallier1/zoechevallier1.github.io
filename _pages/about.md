@@ -4,7 +4,9 @@ title: About Me
 permalink: /
 lang: en
 ref: about
-subtitle: <a href='#'>Researcher at University of Verona, Italy</a>.
+subtitle: Postdoctoral researcher at the <a href="https://www.univr.it/en/">University of Verona</a>
+research_intro: >
+  In the [DataGEMS project](https://datagems.eu/), I use virtual knowledge graphs to help researchers find and query data across different storage systems.
 
 cv_download_label: Download CV
 research_title: Current research
@@ -34,6 +36,6 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a Postdoctoral Researcher at the University of Verona in Italy, under the supervision of Matteo Lissandrini. My research focuses on data discovery and management, particularly knowledge graphs.
+My postdoctoral research is supervised by Matteo Lissandrini.
 
 I obtained my PhD entitled "Data Discovery and Extraction in the Web of Data" in September 2025 in the David Laboratory, University of Versailles Paris Saclay and the local authority Grand Paris Sud. My PhD work was supervised by Zoubida Kedad, Béatrice Finance.

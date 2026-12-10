@@ -12,6 +12,9 @@ layout: default
       {% endif %}
     </h1>
     <p class="desc">{{ page.subtitle }}</p>
+    {% if page.research_intro %}
+      {{ page.research_intro | markdownify }}
+    {% endif %}
     {% if page.cv_download_label and site.data.socials.cv_pdf %}
       <a class="profile-cv-link" href="{{ site.data.socials.cv_pdf | relative_url }}" download>{{ page.cv_download_label }}</a>
     {% endif %}

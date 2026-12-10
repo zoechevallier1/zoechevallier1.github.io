@@ -5,7 +5,9 @@ permalink: /fr/
 lang: fr
 ref: about
 nav: true
-subtitle: <a href='#'>Chercheuse à l'Université de Vérone, Italie</a>.
+subtitle: Chercheuse postdoctorale à l’<a href="https://www.univr.it/en/">Université de Vérone</a>
+research_intro: >
+  Dans le cadre du [projet DataGEMS](https://datagems.eu/), j’utilise des graphes de connaissances virtuels pour faciliter la recherche et l’interrogation de données réparties entre différents systèmes de stockage.
 
 cv_download_label: Télécharger le CV
 research_title: Recherches en cours
@@ -36,6 +38,6 @@ latest_posts:
 
 <!-- Écrivez ici votre version française de la page About. -->
 
-Je suis chercheuse en contrat postdoctoral à l'Université de Vérone, en Italie, sous la supervision de Matteo Lissandrini. Mes recherches portent sur la découverte et la gestion des données, en particulier sur les graphes de connaissances.
+Mes recherches postdoctorales sont encadrées par Matteo Lissandrini.
 
 J'ai obtenu mon doctorat, intitulé "Découverte et extraction de données pertinentes dans le web des données", en septembre 2025 au laboratoire DAVID (Université de Versailles Paris-Saclay) en collaboration avec la collectivité Grand Paris Sud. Ma thèse a été encadrée par Zoubida Kedad et Béatrice Finance.
