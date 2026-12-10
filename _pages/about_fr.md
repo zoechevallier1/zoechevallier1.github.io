@@ -16,16 +16,6 @@ profile:
 
 selected_papers: true
 social: true
-
-announcements:
-  enabled: false
-  scrollable: false
-  limit: 5
-
-latest_posts:
-  enabled: false
-  scrollable: false
-  limit: 3
 ---
 
 Dans le cadre du [projet DataGEMS](https://datagems.eu/), je travaille sur le développement d'un moteur de requêtes multi-modèles pour interroger des données hétérogènes.
